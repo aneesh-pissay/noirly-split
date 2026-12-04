@@ -67,7 +67,7 @@ export default function NewGroupPage() {
         )}
       >
         <label className="block">
-          <span className="mb-1 block font-mono text-[11px] tracking-[0.14em] uppercase text-muted-foreground-foreground">
+          <span className="mb-1 block font-mono text-[0.75rem] text-muted-foreground-foreground">
             Name
           </span>
           <input
@@ -84,7 +84,7 @@ export default function NewGroupPage() {
 
         <div className="grid grid-cols-2 gap-3">
           <label className="block">
-            <span className="mb-1 block font-mono text-[11px] tracking-[0.14em] uppercase text-muted-foreground-foreground">
+            <span className="mb-1 block font-mono text-[0.75rem] text-muted-foreground-foreground">
               Icon
             </span>
             <input
@@ -94,7 +94,7 @@ export default function NewGroupPage() {
             />
           </label>
           <label className="block">
-            <span className="mb-1 block font-mono text-[11px] tracking-[0.14em] uppercase text-muted-foreground-foreground">
+            <span className="mb-1 block font-mono text-[0.75rem] text-muted-foreground-foreground">
               Color
             </span>
             <input
@@ -106,11 +106,11 @@ export default function NewGroupPage() {
         </div>
 
         <label className="block">
-          <span className="mb-1 block font-mono text-[11px] tracking-[0.14em] uppercase text-muted-foreground-foreground">
+          <span className="mb-1 block font-mono text-[0.75rem] text-muted-foreground-foreground">
             Base currency
           </span>
           <input
-            className="h-10 w-full border border border-[var(--hairline)] bg-transparent px-3 font-mono text-sm uppercase outline-none focus:border-solid"
+            className="h-10 w-full border border border-[var(--hairline)] bg-transparent px-3 font-mono text-sm outline-none focus:border-solid"
             {...register("baseCurrency")}
           />
           {errors.baseCurrency ? (

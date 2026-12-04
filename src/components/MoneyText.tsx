@@ -14,7 +14,7 @@ export function MoneyText({
   const prefix = signed && amount > 0 ? "+" : "";
   return (
     <span
-      className={`font-mono tabular-nums tracking-wide ${className}`}
+      className={`font-mono tabular-nums ${className}`}
     >
       {prefix}
       {formatMoney(amount, currency)}

@@ -27,7 +27,7 @@ export default function HomePage() {
       />
 
       <div className="mt-8 border border-[var(--hairline)] bg-[var(--surface)] p-5 sm:max-w-xs">
-        <p className="font-mono text-[11px] tracking-[0.14em] uppercase text-muted-foreground-foreground">
+        <p className="font-mono text-[0.75rem] text-muted-foreground-foreground">
           Groups
         </p>
         <DotMatrixNumeral className="mt-3 text-3xl">
@@ -37,12 +37,12 @@ export default function HomePage() {
 
       <section className="mt-10">
         <div className="flex items-end justify-between gap-3">
-          <h2 className="font-mono text-[11px] tracking-[0.16em] uppercase text-muted-foreground-foreground">
+          <h2 className="font-mono text-[0.75rem] text-muted-foreground-foreground">
             Your groups
           </h2>
           <Link
             href="/groups/new"
-            className="font-mono text-[11px] tracking-[0.14em] uppercase text-muted-foreground-foreground hover:text-foreground"
+            className="font-mono text-[0.75rem] text-muted-foreground-foreground hover:text-foreground"
           >
             Add →
           </Link>
@@ -59,7 +59,7 @@ export default function HomePage() {
 
         {data && data.groups.length === 0 ? (
           <div className="mt-4 border border-[var(--hairline)] px-6 py-10">
-            <p className="font-display text-2xl font-bold uppercase tracking-[-0.03em]">
+            <p className="font-display text-2xl font-medium tracking-[-0.03em]">
               No groups yet
             </p>
             <p className="mt-2 text-sm text-muted-foreground-foreground">
@@ -81,15 +81,15 @@ export default function HomePage() {
                 >
                   <div className="flex items-start justify-between gap-3">
                     <div>
-                      <p className="font-display text-lg font-bold tracking-[-0.03em] uppercase">
+                      <p className="font-display text-lg font-medium tracking-[-0.03em]">
                         {group.icon ? `${group.icon} ` : ""}
                         {group.name}
                       </p>
-                      <p className="mt-2 font-mono text-[11px] tracking-[0.12em] uppercase opacity-70">
+                      <p className="mt-2 font-mono text-[0.75rem] opacity-70">
                         {group.baseCurrency}
                       </p>
                     </div>
-                    <span className="font-mono text-[10px] tracking-[0.14em] uppercase opacity-70">
+                    <span className="font-mono text-[0.75rem] opacity-70">
                       Open
                     </span>
                   </div>

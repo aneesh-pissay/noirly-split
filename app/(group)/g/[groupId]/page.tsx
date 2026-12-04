@@ -53,7 +53,7 @@ export default function GroupExpensesPage() {
 
       {expenses.data && expenses.data.expenses.length === 0 ? (
         <div className="mt-6 border border border-[var(--hairline)] px-6 py-10">
-          <p className="font-display text-2xl font-bold uppercase tracking-[-0.03em]">
+          <p className="font-display text-2xl font-medium tracking-[-0.03em]">
             No expenses yet
           </p>
           <p className="mt-2 text-sm text-muted-foreground-foreground">
@@ -83,7 +83,7 @@ export default function GroupExpensesPage() {
                     <p className="truncate text-sm font-medium">
                       {expense.description}
                     </p>
-                    <p className="mt-1 font-mono text-[11px] tracking-[0.1em] uppercase text-muted-foreground-foreground">
+                    <p className="mt-1 font-mono text-[0.75rem] tracking-[0.1em] text-muted-foreground-foreground">
                       {expense.date}
                       {expense.category ? ` · ${expense.category}` : ""}
                       {" · "}

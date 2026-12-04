@@ -165,7 +165,7 @@ export function CommandPalette() {
             ) : null}
             {Object.entries(grouped).map(([group, groupItems]) => (
               <div key={group} className="mb-2">
-                <p className="px-3 py-1 font-mono text-[10px] tracking-[0.16em] uppercase text-muted-foreground-foreground">
+                <p className="px-3 py-1 font-mono text-[0.75rem] text-muted-foreground-foreground">
                   {group}
                 </p>
                 <ul>
@@ -186,7 +186,7 @@ export function CommandPalette() {
                         >
                           <span>{item.label}</span>
                           {item.hint ? (
-                            <span className="font-mono text-[10px] uppercase opacity-70">
+                            <span className="font-mono text-[0.75rem] opacity-70">
                               {item.hint}
                             </span>
                           ) : null}

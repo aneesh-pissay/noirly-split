@@ -73,7 +73,7 @@ export default function ExpenseDetailPage() {
     <PageContainer size="md">
       <Link
         href={`/g/${groupId}`}
-        className="font-mono text-[11px] tracking-[0.14em] uppercase text-muted-foreground-foreground hover:text-foreground"
+        className="font-mono text-[0.75rem] text-muted-foreground-foreground hover:text-foreground"
       >
         ← Expenses
       </Link>
@@ -107,7 +107,7 @@ export default function ExpenseDetailPage() {
         <MoneyText
           amount={e.amount}
           currency={e.currency}
-          className="text-3xl font-bold"
+          className="text-3xl font-medium"
         />
         {e.currency !== baseCurrency || e.fxRateToBase !== 1 ? (
           <p className="mt-2 text-sm text-muted-foreground-foreground">
@@ -127,7 +127,7 @@ export default function ExpenseDetailPage() {
       ) : null}
 
       <section className="mt-8">
-        <h2 className="font-mono text-[11px] tracking-[0.16em] uppercase text-muted-foreground-foreground">
+        <h2 className="font-mono text-[0.75rem] text-muted-foreground-foreground">
           Paid by
         </h2>
         <ul className="mt-3 divide-y divide-dashed divide-[var(--hairline)] border border border-[var(--hairline)]">
@@ -141,7 +141,7 @@ export default function ExpenseDetailPage() {
       </section>
 
       <section className="mt-8">
-        <h2 className="font-mono text-[11px] tracking-[0.16em] uppercase text-muted-foreground-foreground">
+        <h2 className="font-mono text-[0.75rem] text-muted-foreground-foreground">
           Split
         </h2>
         <ul className="mt-3 divide-y divide-dashed divide-[var(--hairline)] border border border-[var(--hairline)]">

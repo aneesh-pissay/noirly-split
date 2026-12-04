@@ -114,11 +114,11 @@ export default function GroupSettingsPage() {
           update.mutate();
         }}
       >
-        <p className="font-mono text-[11px] tracking-[0.16em] uppercase text-muted-foreground-foreground">
+        <p className="font-mono text-[0.75rem] text-muted-foreground-foreground">
           Details
         </p>
         <label className="block">
-          <span className="mb-1 block font-mono text-[11px] tracking-[0.14em] uppercase text-muted-foreground-foreground">
+          <span className="mb-1 block font-mono text-[0.75rem] text-muted-foreground-foreground">
             Name
           </span>
           <input
@@ -130,7 +130,7 @@ export default function GroupSettingsPage() {
         </label>
         <div className="grid grid-cols-2 gap-3">
           <label className="block">
-            <span className="mb-1 block font-mono text-[11px] tracking-[0.14em] uppercase text-muted-foreground-foreground">
+            <span className="mb-1 block font-mono text-[0.75rem] text-muted-foreground-foreground">
               Icon
             </span>
             <input
@@ -140,7 +140,7 @@ export default function GroupSettingsPage() {
             />
           </label>
           <label className="block">
-            <span className="mb-1 block font-mono text-[11px] tracking-[0.14em] uppercase text-muted-foreground-foreground">
+            <span className="mb-1 block font-mono text-[0.75rem] text-muted-foreground-foreground">
               Color
             </span>
             <input
@@ -151,11 +151,11 @@ export default function GroupSettingsPage() {
           </label>
         </div>
         <label className="block">
-          <span className="mb-1 block font-mono text-[11px] tracking-[0.14em] uppercase text-muted-foreground-foreground">
+          <span className="mb-1 block font-mono text-[0.75rem] text-muted-foreground-foreground">
             Base currency
           </span>
           <input
-            className="h-10 w-full border border border-[var(--hairline)] bg-transparent px-3 font-mono text-sm uppercase outline-none focus:border-solid"
+            className="h-10 w-full border border border-[var(--hairline)] bg-transparent px-3 font-mono text-sm outline-none focus:border-solid"
             value={baseCurrency}
             onChange={(e) => setBaseCurrency(e.target.value.toUpperCase())}
             maxLength={3}
@@ -176,11 +176,11 @@ export default function GroupSettingsPage() {
       </form>
 
       <section className="mt-8 border border border-[var(--hairline)] bg-[var(--surface)] p-5">
-        <p className="font-mono text-[11px] tracking-[0.16em] uppercase text-muted-foreground-foreground">
+        <p className="font-mono text-[0.75rem] text-muted-foreground-foreground">
           Invite
         </p>
         <label className="mt-4 block">
-          <span className="mb-1 block font-mono text-[11px] tracking-[0.14em] uppercase text-muted-foreground-foreground">
+          <span className="mb-1 block font-mono text-[0.75rem] text-muted-foreground-foreground">
             Email (optional)
           </span>
           <input
@@ -201,7 +201,7 @@ export default function GroupSettingsPage() {
           {mailto ? (
             <a
               href={mailto}
-              className="font-mono text-[11px] tracking-[0.14em] uppercase text-muted-foreground-foreground hover:text-foreground"
+              className="font-mono text-[0.75rem] text-muted-foreground-foreground hover:text-foreground"
             >
               Open email draft
             </a>
@@ -214,7 +214,7 @@ export default function GroupSettingsPage() {
             </code>
             <button
               type="button"
-              className="font-mono text-[11px] tracking-[0.14em] uppercase text-muted-foreground-foreground hover:text-foreground"
+              className="font-mono text-[0.75rem] text-muted-foreground-foreground hover:text-foreground"
               onClick={() => void copyLink()}
             >
               {copied ? "Copied" : "Copy link"}
@@ -239,9 +239,9 @@ export default function GroupSettingsPage() {
                 <p className="text-sm font-medium">
                   {member.displayName ?? "Member"}
                 </p>
-                <p className="font-mono text-[11px] text-muted-foreground-foreground">{member.email}</p>
+                <p className="font-mono text-[0.75rem] text-muted-foreground-foreground">{member.email}</p>
               </div>
-              <p className="font-mono text-[11px] tracking-[0.12em] uppercase text-muted-foreground-foreground">
+              <p className="font-mono text-[0.75rem] text-muted-foreground-foreground">
                 Joined {new Date(member.joinedAt).toLocaleDateString()}
               </p>
             </li>
@@ -308,7 +308,7 @@ export default function GroupSettingsPage() {
       <p className="mt-8">
         <Link
           href={`/g/${groupId}`}
-          className="font-mono text-[11px] tracking-[0.14em] uppercase text-muted-foreground-foreground hover:text-foreground"
+          className="font-mono text-[0.75rem] text-muted-foreground-foreground hover:text-foreground"
         >
           ← Back to expenses
         </Link>

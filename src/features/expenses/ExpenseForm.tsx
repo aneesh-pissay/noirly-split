@@ -395,7 +395,7 @@ export function ExpenseForm({
           <Label htmlFor="expense-currency">Currency</Label>
           <Input
             id="expense-currency"
-            className="font-mono uppercase"
+            className="font-mono"
             value={currency}
             onChange={(e) => setCurrency(e.target.value.toUpperCase())}
             maxLength={3}
@@ -452,7 +452,7 @@ export function ExpenseForm({
       </div>
 
       <fieldset className="flex flex-col gap-3">
-        <legend className="font-mono text-[11px] tracking-[0.14em] uppercase text-muted-foreground-foreground">
+        <legend className="font-mono text-[0.75rem] text-muted-foreground-foreground">
           Paid by
         </legend>
         {payers.map((p, idx) => (
@@ -489,7 +489,7 @@ export function ExpenseForm({
         ))}
         <button
           type="button"
-          className="self-start font-mono text-[11px] tracking-[0.14em] uppercase text-muted-foreground-foreground hover:text-foreground"
+          className="self-start font-mono text-[0.75rem] text-muted-foreground-foreground hover:text-foreground"
           onClick={() =>
             setPayers((prev) => [
               ...prev,
@@ -502,7 +502,7 @@ export function ExpenseForm({
       </fieldset>
 
       <fieldset className="flex flex-col gap-3">
-        <legend className="font-mono text-[11px] tracking-[0.14em] uppercase text-muted-foreground-foreground">
+        <legend className="font-mono text-[0.75rem] text-muted-foreground-foreground">
           Split method
         </legend>
         <div className="flex flex-wrap gap-2">
@@ -524,7 +524,7 @@ export function ExpenseForm({
       </fieldset>
 
       <fieldset className="flex flex-col gap-3">
-        <legend className="font-mono text-[11px] tracking-[0.14em] uppercase text-muted-foreground-foreground">
+        <legend className="font-mono text-[0.75rem] text-muted-foreground-foreground">
           Participants
         </legend>
         <ul className="divide-y divide-dashed divide-[var(--hairline)] border border border-[var(--hairline)]">
@@ -597,7 +597,7 @@ export function ExpenseForm({
           className="border border border-[var(--hairline)] px-4 py-3"
           aria-live="polite"
         >
-          <p className="font-mono text-[11px] tracking-[0.14em] uppercase text-muted-foreground-foreground">
+          <p className="font-mono text-[0.75rem] text-muted-foreground-foreground">
             Split preview
           </p>
           <ul className="mt-2 space-y-1">
@@ -615,7 +615,7 @@ export function ExpenseForm({
       ) : null}
 
       <label className="flex flex-col gap-2">
-        <span className="font-mono text-[11px] tracking-[0.14em] uppercase text-muted-foreground-foreground">
+        <span className="font-mono text-[0.75rem] text-muted-foreground-foreground">
           Receipt photo
         </span>
         <input

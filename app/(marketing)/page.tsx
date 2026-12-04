@@ -56,7 +56,7 @@ export default async function LandingPage() {
             <BrandMark className="size-[4.25rem] md:size-20" />
             <p className="eyebrow mt-7">Shared expenses</p>
             <h1 className="display-lg mt-4 text-balance">
-              Split costs. Settle up. Done.
+              Split shared costs and settle up
             </h1>
             <p className="lede mt-5 text-center">
               Groups, splits, and simplified balances for friends, roommates, and
@@ -66,7 +66,7 @@ export default async function LandingPage() {
             <div className="mt-9 w-full max-w-xs">
               <NoirlyLoginButton redirectTo="/home" />
             </div>
-            <p className="meta mt-4">Opens Noirly Identity in a secure popup</p>
+            <p className="field-hint mt-4">Opens Noirly Identity in a secure popup</p>
           </div>
         </section>
 

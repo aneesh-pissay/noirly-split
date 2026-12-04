@@ -4,6 +4,7 @@ import { safeLocalPath } from "@/src/lib/safe-path";
 
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
+import { Button } from "@noirly-dev/ui";
 import { SplitBusyScreen } from "@/src/components/SplitBusyScreen";
 
 const AUTH_MESSAGE = "noirly-auth";
@@ -150,9 +151,10 @@ export function NoirlyLoginButton({
             document.body,
           )
         : null}
-      <button
-        className="flex h-12 w-full cursor-pointer items-center justify-center bg-[var(--accent-ink)] px-5 font-mono text-[11px] font-semibold tracking-[0.16em] text-[var(--accent)] uppercase transition-colors hover:bg-transparent hover:text-[var(--accent-ink)] hover:outline hover:outline-1 hover:outline-dashed hover:outline-[var(--accent-ink)] disabled:cursor-not-allowed disabled:opacity-50"
+      <Button
         type="button"
+        size="lg"
+        className="w-full"
         onClick={openIdentityPopup}
         disabled={waiting}
       >
@@ -161,9 +163,9 @@ export function NoirlyLoginButton({
           : waiting
             ? "Waiting for Identity…"
             : "Noirly Login"}
-      </button>
+      </Button>
       {error ? (
-        <p className="font-mono text-[11px] tracking-[0.08em] text-[var(--accent-ink)]/70">
+        <p className="field-error text-center" role="alert">
           {error}
         </p>
       ) : null}

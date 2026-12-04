@@ -42,10 +42,10 @@ export default function InvitePage() {
     <div className="flex min-h-dvh flex-1 flex-col">
       <header className="flex items-center justify-between border-b border border-[var(--hairline)] px-5 py-5 md:px-10">
         <Link href="/" className="flex items-center gap-3">
-          <span className="flex h-11 w-11 items-center justify-center border border border-[var(--hairline)] font-mono text-xs font-bold tracking-[0.12em]">
+          <span className="flex h-11 w-11 items-center justify-center border border border-[var(--hairline)] font-mono text-xs font-medium">
             NS
           </span>
-          <p className="font-display text-lg font-bold tracking-[-0.04em] uppercase md:text-2xl">
+          <p className="font-display text-lg font-medium tracking-[-0.04em] md:text-2xl">
             Noirly Split
           </p>
         </Link>
@@ -53,7 +53,7 @@ export default function InvitePage() {
 
       <div className="flex min-h-0 flex-1 flex-col lg:flex-row">
         <div className="pointer-events-none hidden w-10 shrink-0 items-center justify-center border-r border border-[var(--hairline)] lg:flex">
-          <span className="font-mono text-[10px] font-medium tracking-[0.28em] uppercase [writing-mode:vertical-rl] rotate-180">
+          <span className="font-mono text-[0.75rem] font-medium [writing-mode:vertical-rl] rotate-180">
             Invite
           </span>
         </div>
@@ -69,10 +69,10 @@ export default function InvitePage() {
           ) : null}
           {preview.data ? (
             <div>
-              <p className="font-mono text-[11px] tracking-[0.2em] uppercase text-muted-foreground-foreground">
+              <p className="font-mono text-[0.75rem] tracking-[0.2em] text-muted-foreground-foreground">
                 Join group
               </p>
-              <h1 className="text-perforated mt-4 font-display text-5xl leading-[0.9] font-bold tracking-[-0.05em] uppercase md:text-7xl">
+              <h1 className="text-perforated mt-4 font-display text-5xl leading-[0.9] font-medium tracking-[-0.05em] md:text-7xl">
                 {preview.data.group.name}
               </h1>
               <p className="mt-6 max-w-md text-base text-muted-foreground-foreground">
@@ -94,7 +94,7 @@ export default function InvitePage() {
         </section>
 
         <section className="flex w-full flex-col justify-center gap-6 bg-[var(--surface-2)] px-5 py-10 text-[var(--accent-ink)] md:px-12 md:py-16 lg:w-[42%] lg:max-w-xl">
-          <p className="font-mono text-[11px] tracking-[0.18em] uppercase text-[var(--accent-ink)]/55">
+          <p className="font-mono text-[0.75rem] text-[var(--accent-ink)]/55">
             Continue
           </p>
           {error ? (
@@ -103,7 +103,7 @@ export default function InvitePage() {
             </p>
           ) : null}
           <Button
-            className="h-12 w-full font-mono text-[11px] uppercase tracking-[0.16em]"
+            className="h-12 w-full font-mono text-[0.75rem]"
             disabled={!preview.data || accept.isPending}
             onClick={() => {
               setError(null);
@@ -114,7 +114,7 @@ export default function InvitePage() {
           </Button>
           <Link
             href={`/login?next=${encodeURIComponent(`/invites/${token}`)}`}
-            className="font-mono text-[11px] tracking-[0.14em] uppercase text-[var(--accent-ink)]/55 hover:text-[var(--accent-ink)]"
+            className="font-mono text-[0.75rem] text-[var(--accent-ink)]/55 hover:text-[var(--accent-ink)]"
           >
             Sign in first if needed →
           </Link>

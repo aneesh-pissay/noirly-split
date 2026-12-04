@@ -72,7 +72,7 @@ export function AppShell({ children }: Props) {
               className="flex w-full items-center justify-between rounded-xl border border-[var(--hairline)] bg-[var(--surface-2)] px-3 py-2 text-left text-sm text-[var(--muted-foreground)] transition-colors hover:bg-[var(--surface)] hover:text-[var(--foreground)]"
             >
               <span>Search</span>
-              <span className="font-mono text-[10px]">⌘K</span>
+              <span className="font-mono text-[0.75rem]">⌘K</span>
             </button>
           ),
           items: navItems,
@@ -81,7 +81,7 @@ export function AppShell({ children }: Props) {
               <p className="truncate text-sm text-[var(--foreground)]">
                 {me.data?.user.displayName ?? "…"}
               </p>
-              <p className="truncate font-mono text-[11px] text-[var(--muted-foreground)]">
+              <p className="truncate font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                 {me.data?.user.email ?? ""}
               </p>
               <div className="mt-3">
@@ -94,7 +94,7 @@ export function AppShell({ children }: Props) {
           brand: (
             <div className="flex items-center gap-2.5">
               <BrandMark className="h-7 w-7" />
-              <p className="font-display truncate text-sm font-semibold tracking-tight">
+              <p className="font-display truncate text-sm font-medium tracking-tight">
                 {activeGroup?.name ?? "Noirly Split"}
               </p>
             </div>
